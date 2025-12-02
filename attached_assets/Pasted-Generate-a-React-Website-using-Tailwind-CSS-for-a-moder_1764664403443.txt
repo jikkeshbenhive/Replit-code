@@ -1,0 +1,68 @@
+Generate a  React Website using Tailwind CSS for a modern, high-aesthetic charity non-profit website named "Proverbs". The website must be fully responsive, feature complex and engaging design elements, and use mock data (No Backend Needed).
+
+Aesthetic & Design Requirements (CRITICAL):
+
+Visual Style: Modern, clean, inspirational, and professional. Use a color palette of deep navy/charcoal, calming accent colors (e.g., a warm gold or soft teal), and plenty of white space.
+
+Scroll Effects: Implement subtle but noticeable scroll-based animations (e.g., element fade-up/slide-in, subtle parallax background image layers) on every major section to create a unique and premium feel.
+
+Photos/Media: Use high-quality, inspiring image placeholders (e.g., from Unsplash or Placehold.co) to demonstrate a focus on impact and hope.
+
+Layout: Employ flexible layouts (CSS Grid/Flex) to ensure seamless viewing on mobile, tablet, and desktop screens.
+
+Structure & Pages (Use state to manage views/mock-routing):
+The app must manage state to display the following pages/views.
+
+Navigation: Implement a fixed, sticky navigation bar with links to all main pages.
+
+Home Page (/):
+
+Hero Section: Full-width, visually stunning image background with overlay, and a compelling, short call-to-action (CTA).
+
+Mission Statement: A brief, bold quote or mission summary.
+
+Statistics Showcase: Animated counters or visually engaging display of 3-4 key impact metrics (mock data).
+
+Team Showcase: A clean grid featuring 3-4 mock team members (Name, Title, Placeholder Photo, Social Icons).
+
+About Us Page (/about):
+
+Organization History (3 paragraphs of mock history).
+
+Vision and Mission (Use clear, distinct side-by-side or block quotes).
+
+What We Do Page (/programs):
+
+Showcase 3-5 distinct programs/services with corresponding icons, brief descriptions, and a unique visual card style.
+
+Facts & Stats Page (/impact):
+
+Detailed presentation of impact data and statistics, using mock charts (represented visually with colored bars/circles, no external library needed) and compelling testimonials.
+
+Get Involved Page (/get-involved):
+
+3-4 prominent Call-to-Action sections (e.g., "Donate," "Volunteer," "Fundraise") presented as distinct, engaging blocks with bold typography and hover effects.
+
+Be Encouraged - Podcast List Page (/podcast):
+
+A clean list/grid of 5 mock podcast episodes (Title, Date, Short Description).
+
+Podcast View Page (/podcast/:id): A mock detail page that shows when an episode is "clicked," featuring a title, mock embedded player area, and episode notes.
+
+Contact Us Page (/contact):
+
+A simple, visually appealing contact form (frontend only, no submission logic needed).
+
+Mock physical address and general contact information.
+
+Gallery Page (/gallery):
+
+A grid-based photo album/media gallery showcasing mock event photos with a neat hover/overlay effect on each image thumbnail.
+
+Technical Constraints:
+
+React
+
+Tailwind CSS for all styling.
+
+Any Libraray if it’s looks good
